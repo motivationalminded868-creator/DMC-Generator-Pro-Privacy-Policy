@@ -1,0 +1,598 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Privacy Policy — DMC Generator Pro</title>
+  <meta name="description" content="Privacy Policy for DMC Generator Pro (ravaiz.ahmad) — offline-first Detailed Marks Certificate and school result card generator.">
+  <meta name="theme-color" content="#0f172a">
+  <style>
+    :root {
+      --bg: #f3f5fa;
+      --surface: #ffffff;
+      --surface-soft: #f8fafc;
+      --ink: #0f172a;
+      --ink-2: #334155;
+      --muted: #64748b;
+      --border: #e2e8f0;
+      --primary: #1e40af;
+      --primary-dark: #0f172a;
+      --primary-soft: #eff6ff;
+      --accent-blue: #0058c6;
+      --accent-red: #d40e12;
+      --accent-gold: #c69738;
+      --success-bg: #f0fdf4;
+      --success-border: #bbf7d0;
+      --success-ink: #166534;
+      --warn-bg: #fffbeb;
+      --warn-border: #fde68a;
+      --warn-ink: #92400e;
+      --radius: 16px;
+      --shadow: 0 8px 30px -8px rgba(15, 23, 42, 0.08), 0 1px 4px rgba(15, 23, 42, 0.04);
+    }
+
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    html {
+      scroll-behavior: smooth;
+    }
+
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+      background: var(--bg);
+      color: var(--ink);
+      line-height: 1.7;
+      font-size: 16px;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    .hero {
+      background: radial-gradient(circle at 85% 15%, rgba(37, 99, 235, 0.25), transparent 45%),
+                  linear-gradient(135deg, #0b1633 0%, #152b63 55%, #1e40af 100%);
+      color: #ffffff;
+      padding: 44px 20px 68px;
+      border-bottom: 1px solid rgba(255, 255, 255, 0.08);
+    }
+
+    .hero-inner {
+      max-width: 900px;
+      margin: 0 auto;
+    }
+
+    .brand-row {
+      display: flex;
+      align-items: center;
+      gap: 16px;
+      flex-wrap: wrap;
+      margin-bottom: 18px;
+    }
+
+    .brand-badge {
+      width: 66px;
+      height: 66px;
+      border-radius: 16px;
+      background: #ffffff;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      box-shadow: 0 12px 28px rgba(2, 6, 23, 0.35);
+      flex-shrink: 0;
+      padding: 6px;
+    }
+
+    .brand-badge svg {
+      width: 100%;
+      height: 100%;
+      display: block;
+    }
+
+    .brand-text .kicker {
+      display: inline-block;
+      font-size: 12px;
+      font-weight: 700;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      color: #93c5fd;
+      margin-bottom: 4px;
+    }
+
+    .brand-text h1 {
+      font-size: clamp(1.65rem, 3.2vw, 2.25rem);
+      font-weight: 800;
+      letter-spacing: -0.02em;
+      line-height: 1.2;
+    }
+
+    .hero-sub {
+      color: rgba(255, 255, 255, 0.86);
+      max-width: 720px;
+      font-size: 0.98rem;
+      margin-top: 8px;
+    }
+
+    .meta-pills {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+      margin-top: 20px;
+    }
+
+    .pill {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      background: rgba(255, 255, 255, 0.12);
+      border: 1px solid rgba(255, 255, 255, 0.18);
+      color: #f8fafc;
+      font-size: 13px;
+      font-weight: 600;
+      padding: 6px 12px;
+      border-radius: 999px;
+    }
+
+    .container {
+      max-width: 900px;
+      margin: -34px auto 48px;
+      padding: 0 18px;
+    }
+
+    .card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      box-shadow: var(--shadow);
+      padding: 28px;
+      margin-bottom: 20px;
+    }
+
+    .summary-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(190px, 1fr));
+      gap: 12px;
+      margin-top: 16px;
+    }
+
+    .summary-item {
+      background: var(--surface-soft);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 14px 16px;
+    }
+
+    .summary-item .label {
+      font-size: 12px;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.05em;
+      color: var(--muted);
+      margin-bottom: 4px;
+    }
+
+    .summary-item .value {
+      font-size: 15px;
+      font-weight: 700;
+      color: var(--ink);
+    }
+
+    .summary-item.good {
+      background: var(--success-bg);
+      border-color: var(--success-border);
+    }
+
+    .summary-item.good .value {
+      color: var(--success-ink);
+    }
+
+    .toc {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+      margin-top: 16px;
+      padding-top: 16px;
+      border-top: 1px solid var(--border);
+    }
+
+    .toc a {
+      font-size: 13px;
+      font-weight: 600;
+      color: var(--primary);
+      background: var(--primary-soft);
+      border: 1px solid #dbeafe;
+      padding: 5px 11px;
+      border-radius: 8px;
+      text-decoration: none;
+      transition: background 0.15s ease, border-color 0.15s ease;
+    }
+
+    .toc a:hover {
+      background: #dbeafe;
+      border-color: #bfdbfe;
+    }
+
+    h2 {
+      font-size: 1.22rem;
+      font-weight: 800;
+      color: var(--primary-dark);
+      margin-bottom: 12px;
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      letter-spacing: -0.01em;
+    }
+
+    .sec-num {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      width: 28px;
+      height: 28px;
+      border-radius: 8px;
+      background: var(--primary-soft);
+      color: var(--primary);
+      font-size: 13px;
+      font-weight: 800;
+      flex-shrink: 0;
+    }
+
+    p {
+      color: var(--ink-2);
+      margin-bottom: 12px;
+    }
+
+    p:last-child {
+      margin-bottom: 0;
+    }
+
+    ul {
+      padding-left: 20px;
+      margin: 10px 0 12px;
+      color: var(--ink-2);
+    }
+
+    li {
+      margin-bottom: 8px;
+    }
+
+    li:last-child {
+      margin-bottom: 0;
+    }
+
+    code {
+      font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+      font-size: 0.88em;
+      background: #f1f5f9;
+      color: #0f172a;
+      padding: 2px 6px;
+      border-radius: 6px;
+      border: 1px solid #e2e8f0;
+    }
+
+    .callout {
+      border-radius: 12px;
+      padding: 14px 16px;
+      margin-top: 14px;
+      font-size: 14.5px;
+    }
+
+    .callout-info {
+      background: var(--primary-soft);
+      border: 1px solid #bfdbfe;
+      color: #1e3a8a;
+    }
+
+    .callout-warn {
+      background: var(--warn-bg);
+      border: 1px solid var(--warn-border);
+      color: var(--warn-ink);
+    }
+
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      margin-top: 12px;
+      font-size: 14.5px;
+    }
+
+    th, td {
+      text-align: left;
+      padding: 11px 12px;
+      border-bottom: 1px solid var(--border);
+      vertical-align: top;
+    }
+
+    th {
+      background: var(--surface-soft);
+      color: var(--ink);
+      font-weight: 700;
+      font-size: 13px;
+      text-transform: uppercase;
+      letter-spacing: 0.04em;
+    }
+
+    tr:last-child td {
+      border-bottom: none;
+    }
+
+    .contact-box {
+      background: var(--surface-soft);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 18px 20px;
+      margin-top: 12px;
+    }
+
+    .contact-row {
+      display: grid;
+      grid-template-columns: 165px 1fr;
+      gap: 8px 14px;
+      padding: 6px 0;
+      font-size: 15px;
+    }
+
+    .contact-row strong {
+      color: var(--ink);
+    }
+
+    .contact-row a {
+      color: var(--primary);
+      font-weight: 600;
+      text-decoration: none;
+    }
+
+    .contact-row a:hover {
+      text-decoration: underline;
+    }
+
+    .footer {
+      text-align: center;
+      color: var(--muted);
+      font-size: 13.5px;
+      margin-top: 28px;
+      padding: 0 12px;
+    }
+
+    @media (max-width: 640px) {
+      .hero {
+        padding: 32px 16px 56px;
+      }
+
+      .card {
+        padding: 20px 18px;
+      }
+
+      .contact-row {
+        grid-template-columns: 1fr;
+        gap: 2px;
+      }
+
+      th, td {
+        padding: 9px 8px;
+        font-size: 13.5px;
+      }
+    }
+
+    @media print {
+      body {
+        background: #ffffff;
+      }
+      .hero {
+        background: #0f172a !important;
+        -webkit-print-color-adjust: exact;
+        print-color-adjust: exact;
+        padding: 24px 16px 32px;
+      }
+      .container {
+        margin: 12px auto;
+      }
+      .card {
+        box-shadow: none;
+        break-inside: avoid;
+      }
+      .toc {
+        display: none;
+      }
+    }
+  </style>
+</head>
+<body>
+  <header class="hero">
+    <div class="hero-inner">
+      <div class="brand-row">
+        <div class="brand-badge" aria-hidden="true">
+          <!-- Inline SVG matching Pro DMC Brand Mark -->
+          <svg viewBox="0 0 160 160" xmlns="http://www.w3.org/2000/svg">
+            <rect width="160" height="160" rx="34" fill="#ffffff"/>
+            <path d="M22 114 C46 138, 108 134, 142 100 C112 122, 52 124, 30 105 Z" fill="#f59e0b"/>
+            <path d="M98 44 C128 38, 152 58, 142 88 C144 62, 122 48, 96 50 Z" fill="#0058c6"/>
+            <path d="M40 28 H94 C98 28 100 32 98 37 L91 54 C89 58 85 60 81 60 H29 C25 60 23 56 25 51 L32 34 C34 30 37 28 40 28 Z" fill="#d40e12"/>
+            <text x="61" y="51" text-anchor="middle" fill="#ffffff" font-family="Arial, sans-serif" font-style="italic" font-weight="900" font-size="22">Pro</text>
+            <text x="80" y="103" text-anchor="middle" fill="#07224d" font-family="'Arial Black', Arial, sans-serif" font-style="italic" font-weight="900" font-size="48" letter-spacing="-1">DMC</text>
+          </svg>
+        </div>
+        <div class="brand-text">
+          <span class="kicker">Official Privacy Policy</span>
+          <h1>DMC Generator Pro</h1>
+        </div>
+      </div>
+      <p class="hero-sub">
+        Your school and student result records belong solely to you. <strong>DMC Generator Pro</strong> is built as an offline-first educational utility with zero developer servers, zero user tracking, and zero advertisements.
+      </p>
+      <div class="meta-pills">
+        <span class="pill">App ID: ravaiz.ahmad</span>
+        <span class="pill">Effective Date: December 25, 2026</span>
+        <span class="pill">Last Updated: December 25, 2026</span>
+      </div>
+    </div>
+  </header>
+
+  <main class="container">
+    <!-- Quick Play Console Data Safety Overview -->
+    <section class="card" aria-labelledby="overview-heading">
+      <h2 id="overview-heading"><span class="sec-num">0</span> Privacy At a Glance</h2>
+      <p>
+        This Privacy Policy explains how <strong>DMC Generator Pro</strong> (Android package <code>ravaiz.ahmad</code>) handles information when you use the mobile app or web interface to create, preview, and export Detailed Marks Certificates (DMCs) and school result sheets.
+      </p>
+      <div class="summary-grid">
+        <div class="summary-item good">
+          <div class="label">Developer Data Collection</div>
+          <div class="value">None (0% Collected)</div>
+        </div>
+        <div class="summary-item good">
+          <div class="label">Third-Party Sharing</div>
+          <div class="value">None (No Ads or Trackers)</div>
+        </div>
+        <div class="summary-item">
+          <div class="label">Where Records Stay</div>
+          <div class="value">Locally On Your Device</div>
+        </div>
+        <div class="summary-item">
+          <div class="label">Account / Login</div>
+          <div class="value">Not Required</div>
+        </div>
+      </div>
+      <nav class="toc" aria-label="Privacy policy sections">
+        <a href="#sec-data">1. Information Stored Locally</a>
+        <a href="#sec-files">2. Files, Photos &amp; Optional Links</a>
+        <a href="#sec-permissions">3. Permissions &amp; Offline SDKs</a>
+        <a href="#sec-sharing">4. Sharing &amp; Third Parties</a>
+        <a href="#sec-retention">5. Backup, Control &amp; Deletion</a>
+        <a href="#sec-children">6. Student &amp; Children's Privacy</a>
+        <a href="#sec-changes">7. Policy Updates</a>
+        <a href="#sec-contact">8. Contact Us</a>
+      </nav>
+    </section>
+
+    <section class="card" id="sec-data">
+      <h2><span class="sec-num">1</span> Information You Enter &amp; Local Device Storage</h2>
+      <p>
+        <strong>DMC Generator Pro</strong> works locally on your phone, tablet, or browser without requiring registration, sign-in, or cloud synchronization. Any data you enter into the app is stored strictly on your own device using local browser/WebView storage (<code>IndexedDB</code> and <code>localStorage</code>):
+      </p>
+      <ul>
+        <li><strong>School &amp; Institution Details:</strong> School name, optional school address, optional phone/email/website, optional EMIS/affiliation code, school logo, watermark image, and custom header/footer titles.</li>
+        <li><strong>Student &amp; Academic Records:</strong> Student name, father's name, class, roll number, optional admission number, optional date of birth, class teacher name, examination name/date, rank/position, subject names and marks, grades, optional remarks, and optional student profile photos.</li>
+        <li><strong>App Preferences &amp; Design Settings:</strong> Selected DMC template, grading scale thresholds, pass/fail policies, typography, colors, margins, and layout customizations.</li>
+      </ul>
+      <div class="callout callout-info">
+        <strong>No Server Uploads:</strong> We do not maintain any backend servers, cloud databases, or user accounts. We cannot view, access, copy, or recover any student records, marks, or photos entered inside your copy of the app.
+      </div>
+    </section>
+
+    <section class="card" id="sec-files">
+      <h2><span class="sec-num">2</span> Files, Photos, Excel Imports &amp; Optional Photo URLs</h2>
+      <p>
+        The app accesses files only when you explicitly choose them using your device's standard file or gallery picker:
+      </p>
+      <ul>
+        <li><strong>Photos &amp; Logos:</strong> When you select a student photo, bulk photo ZIP archive, school logo, or watermark image, the image is processed and resized locally on your device so it can be rendered into result cards.</li>
+        <li><strong>Excel / CSV Bulk Imports:</strong> Uploaded spreadsheets (<code>.xlsx</code>, <code>.xls</code>, <code>.csv</code>) are parsed directly inside the app on your device; no spreadsheet contents are uploaded to external servers.</li>
+        <li><strong>Optional Photo URLs in Spreadsheets:</strong> Only if you explicitly include an image URL (such as a Google Drive file link or direct image URL) inside an imported Excel/CSV file, your device will request that user-specified URL over HTTPS/HTTP to fetch and embed the student's photo locally. If you do not import photo URLs, the app operates 100% offline with zero external network requests.</li>
+        <li><strong>Exports &amp; JSON Backups:</strong> When you export a PDF, PNG image, ZIP bundle, Excel Gazette sheet, or <code>.json</code> full backup, the file is generated locally on-device and saved to your device storage (including app cache and, where supported, <code>Documents/DMC_Generator_Pro</code>) or passed to the system share sheet only at your command.</li>
+      </ul>
+    </section>
+
+    <section class="card" id="sec-permissions">
+      <h2><span class="sec-num">3</span> App Permissions &amp; Offline Libraries</h2>
+      <p>
+        <strong>DMC Generator Pro</strong> follows data minimization and does not request sensitive runtime permissions such as Location, Camera, Microphone, Contacts, Call Logs, or SMS.
+      </p>
+      <table>
+        <thead>
+          <tr>
+            <th>Capability / Permission</th>
+            <th>Purpose in DMC Generator Pro</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td><code>android.permission.INTERNET</code></td>
+            <td>Standard permission used by Capacitor's local WebView runtime and solely for fetching external student photo links if you voluntarily supply them during an Excel import. Never used for analytics, ads, or background telemetry.</td>
+          </tr>
+          <tr>
+            <td>System File Picker &amp; Share Sheet<br>(<code>Filesystem</code>, <code>Share</code>, <code>FileProvider</code>)</td>
+            <td>Allows you to import logos, photos, Excel files, or backups you select, save exported PDFs/PNGs/backups locally, and share generated DMCs through apps you choose (such as WhatsApp, Email, Drive, or Print).</td>
+          </tr>
+          <tr>
+            <td>Bundled Offline Libraries<br>(<code>jsPDF</code>, <code>html2canvas</code>, <code>SheetJS</code>, <code>JSZip</code>, local fonts)</td>
+            <td>Packaged directly inside the app so PDF generation, image rendering, spreadsheet parsing, and ZIP packaging execute 100% locally without contacting external CDNs.</td>
+          </tr>
+        </tbody>
+      </table>
+    </section>
+
+    <section class="card" id="sec-sharing">
+      <h2><span class="sec-num">4</span> Data Sharing, Analytics &amp; Advertising</h2>
+      <ul>
+        <li><strong>No Advertising SDKs:</strong> DMC Generator Pro does not display advertisements or integrate ad networks.</li>
+        <li><strong>No Analytics or Crash Trackers:</strong> We do not collect usage telemetry, device identifiers (such as Android Advertising ID), IP logs, or behavioral tracking data.</li>
+        <li><strong>User-Initiated Sharing Only:</strong> Generated PDFs, result sheets, images, and backup files leave your device only if and when you explicitly tap <em>Share</em>, <em>Print</em>, <em>Export</em>, or send them via another application on your device.</li>
+      </ul>
+    </section>
+
+    <section class="card" id="sec-retention">
+      <h2><span class="sec-num">5</span> Data Retention, Backups &amp; Your Deletion Rights</h2>
+      <p>
+        Because all information stays on your device, you have complete control over your data at all times:
+      </p>
+      <ul>
+        <li><strong>Edit or Delete Records Anytime:</strong> You can update or remove individual students, school details, grading rules, or uploaded images directly inside the app.</li>
+        <li><strong>Portable Backups:</strong> You can create a complete local <code>.json</code> backup of your school settings, students, and photos under <em>Setup &rarr; Backup &amp; Restore Data</em> and store it safely wherever you choose.</li>
+        <li><strong>Permanent Deletion:</strong> Clearing the app's storage in Android Settings or uninstalling <strong>DMC Generator Pro</strong> permanently deletes the app's local database (<code>IndexedDB</code> / <code>localStorage</code>) from your device. Note: any PDF, PNG, Excel, or backup files you previously exported to shared device folders (e.g., <code>Documents/DMC_Generator_Pro</code>) or shared with others remain where you saved them until you delete them from your file manager.</li>
+      </ul>
+    </section>
+
+    <section class="card" id="sec-children">
+      <h2><span class="sec-num">6</span> Student &amp; Children's Privacy</h2>
+      <p>
+        <strong>DMC Generator Pro</strong> is an administrative and productivity tool intended for use by school administrators, teachers, educators, and parents/guardians to prepare official student result cards. The app is not directed to children to create accounts or submit personal data online, and we do not collect, store, or process any personal data from children or adults on external servers.
+      </p>
+      <p>
+        Schools and educators entering student information (including names, marks, dates of birth, or photographs) are responsible for safeguarding exported files on their devices and complying with applicable institutional policies and local student privacy regulations.
+      </p>
+    </section>
+
+    <section class="card" id="sec-changes">
+      <h2><span class="sec-num">7</span> Changes to This Privacy Policy</h2>
+      <p>
+        We may update this Privacy Policy from time to time if app features, permissions, or regulatory requirements change. Any updates will be posted on this page with an updated <em>Last Updated</em> date at the top. Continued use of the app after updates become effective indicates acceptance of the revised policy.
+      </p>
+    </section>
+
+    <section class="card" id="sec-contact">
+      <h2><span class="sec-num">8</span> Contact Information</h2>
+      <p>
+        If you have any questions, suggestions, or privacy-related inquiries regarding <strong>DMC Generator Pro</strong>, please contact the developer:
+      </p>
+      <!-- TODO BEFORE PUBLISHING TO GITHUB PAGES: Replace the Developer Name and Support Email placeholders below with your actual Google Play Console developer name and support email address. -->
+      <div class="contact-box">
+        <div class="contact-row">
+          <strong>App Name:</strong>
+          <span>DMC Generator Pro</span>
+        </div>
+        <div class="contact-row">
+          <strong>Package ID:</strong>
+          <span><code>ravaiz.ahmad</code></span>
+        </div>
+        <div class="contact-row">
+          <strong>Developer:</strong>
+          <span>ravaizahmad</span>
+        </div>
+        <div class="contact-row">
+          <strong>Support Email:</strong>
+          <span><a href="motivationalminded868@gmail.com">[Replace with Your Play Console Email]</a></span>
+        </div>
+      </div>
+      <div class="callout callout-warn">
+        <strong>Note before uploading to GitHub:</strong> Please replace the bracketed <code>Developer</code> and <code>Support Email</code> placeholders in Section 8 above (and remove this yellow note box) before submitting your GitHub Pages URL to Google Play Console, as Google Play requires a working developer contact email.
+      </div>
+    </section>
+
+    <footer class="footer">
+      <p>&copy; 2026 DMC Generator Pro (<code>ravaiz.ahmad</code>). All rights reserved.</p>
+    </footer>
+  </main>
+</body>
+</html>
